@@ -31,7 +31,6 @@ Otto:
 Gather data. Exploratory analysis.
 
 Basil:
-- Be that bitch
 - Basic data visualisation
 - Gather external resources if needed
 
@@ -44,9 +43,11 @@ Otto:
 Draw conclusions and report.
 
 Basil:
-- Slide deck preparation
+- Model finalisation
+- Final annotations, documentation, etc
 
 Otto:
 - Data representation generation
+- Collect visuals
 
 Individually: Both team members will need to write up their own reports, due on the 12th of December.
