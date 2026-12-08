@@ -43,7 +43,7 @@ Otto:
 Draw conclusions and report.
 
 Basil:
-- Model finalisation
+- Model finalization
 - Final annotations, documentation, etc
 
 Otto:
