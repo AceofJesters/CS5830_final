@@ -1,7 +1,7 @@
 # Youtuber Game Taste Grouping Similarity Analysis
 
 ### Overview:
-This project aims to explore and visualise how related various youtubers are according to youtube metrics compared to how similar their tastes in games are. We will analyse youtuber closeness via the YouTube API and compare information on the games they play via the Steam API. We hope to identify interesting patterns, identify and explain deviations from the patterns, and create an interesting visualisation of the data that we gather to present in our final write-ups.
+This project aims to explore and visualise how related various youtubers are according to youtube metrics compared to how similar their tastes in games are. We will analyse youtuber closeness via the YouTube API and compare information on the games they play via the Steam API. We hope to identify interesting patterns, identify and explain deviations from the patterns, and create an interesting visualization of the data that we gather to present in our final write-ups.
 
 #### Motivation: 
 The primary motivation for this project is to identify interesting patterns for further investigation using the Steam and YouTube API's. The secondary objective is to represent the data in a way that is visually interesting to help foster interest in data science exploration. Our data is sourced from the Youtube and Steam APIs because both have large amounts of data with several variables to choose from.
@@ -13,7 +13,7 @@ Initial exploration will depend largely on which variables we determine to be th
 There are roughly 3 weeks between the project start and the project presentation. Each week will be treated as one sprint. The group will meet up one to two times a week, schedules permitting, to work on the assignment together and check in about the standing of the project.
 
 #### Sprint 1: 
-Get set up for data collection and visualisation. Prepare and deliver proposal/presentation.
+Get set up for data collection and visualization. Prepare and deliver proposal/presentation.
 
 Basil: 
 - Get Youtube API set up for data scraping
