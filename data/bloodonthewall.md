@@ -1,0 +1,13 @@
+- my algorithm knows i like achievement hunting
+- using my youtube suggestions to find youtubers that are likely related. secondary project could be starting from a new youtube account. i guess i could do that now.
+- i feel like there are a lot more ai thumbnails than i necessarily want to see
+- i think minecraft youtubers just play minecraft except for the ones that dont
+- github copilot is terrible at guessing youtuber ids
+- first 30 channels are from my youtube account. next 30 will be what first shows up on a fresh account.
+- why are there so many ai shorts send help
+- i'm sacrificing my algorithm i hope you appreciate that
+- it's nearly midnight and i still need to assemble a script about this
+- how the hell do i figure out what games all of these guys are playing
+- it's been an hour i give tf up
+- the ai thumbnails are also driving me up the wall
+- markiplier just drove a tank through a brick wall and it helped me i think
