@@ -22,7 +22,7 @@ Basil:
 - Write up schedule, documentation, etc
 
 Otto: 
-- Find ways to visualise connections/similarity
+- Find ways to visualize connections/similarity
 - Check format of input for steam API for this use case
 - Draft data formatting scheme
 - Draft slideshow outline
@@ -31,7 +31,7 @@ Otto:
 Gather data. Exploratory analysis.
 
 Basil:
-- Basic data visualisation
+- Basic data visualization
 - Gather external resources if needed
 
 Otto: 
