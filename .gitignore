@@ -1,3 +1,4 @@
-youtube/youtube_api.py
 .env
 docs/report
+data/
+data_assembly/gamer.csv
